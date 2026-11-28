@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang='ar' dir='rtl'>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1,viewport-fit=cover'>
 <title>مَيّة</title>
 <style>
 html{--o1:#22d3ee;--o2:#6366f1;--o3:#34d399;--wa:rgba(56,225,240,.72);--wb:rgba(120,255,214,.46);--a1:#7df5ff;--a2:#b6ffe6;--b1:#071a33;--b2:#050b1f;--ink:#f0fdff;--mute:#9fc3d6}
@@ -14,7 +14,7 @@ html.done{--wa:rgba(52,211,153,.75);--wb:rgba(200,255,170,.5)}
 html,body{margin:0;min-height:100%;background:var(--b2);color:var(--ink);font-family:'Segoe UI',Tahoma,system-ui,sans-serif;overflow-x:hidden}
 body{padding:calc(env(safe-area-inset-top,0px) + 12px) 14px calc(env(safe-area-inset-bottom,0px) + 120px)}
 .bg{position:fixed;inset:0;z-index:0;background:linear-gradient(160deg,var(--b1),var(--b2) 65%,var(--b1))}
-.bg::before{content:"";position:absolute;inset:0;opacity:.5;background:radial-gradient(60% 38% at 90% 4%,var(--o1),transparent 72%),radial-gradient(55% 38% at 4% 55%,var(--o2),transparent 72%),radial-gradient(60% 38% at 96% 98%,var(--o3),transparent 72%)}
+.bg::before{content:'';position:absolute;inset:0;opacity:.5;background:radial-gradient(60% 38% at 90% 4%,var(--o1),transparent 72%),radial-gradient(55% 38% at 4% 55%,var(--o2),transparent 72%),radial-gradient(60% 38% at 96% 98%,var(--o3),transparent 72%)}
 main{position:relative;z-index:1;max-width:480px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
 .pg{display:none;grid-template-columns:minmax(0,1fr);gap:14px}.pg.on{display:grid}
 .glass{position:relative;min-width:0;border-radius:28px;padding:18px;background:linear-gradient(145deg,rgba(255,255,255,.17),rgba(255,255,255,.05));border:1px solid rgba(255,255,255,.2);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 8px 20px rgba(0,0,0,.25)}
@@ -26,7 +26,7 @@ h1{margin:0;font-size:22px;font-weight:800}.sub{color:var(--mute);font-size:13px
 .stage{position:relative;width:260px;height:260px}.stage svg{position:absolute;inset:0;width:100%;height:100%}
 #ring{transition:stroke-dashoffset 1s ease}
 .orb{position:absolute;inset:23px;border-radius:50%;overflow:hidden;background:rgba(0,0,0,.3);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35),inset 0 -12px 30px var(--wa)}
-.orb::after{content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;z-index:3;background:radial-gradient(ellipse 38% 22% at 30% 16%,rgba(255,255,255,.55),transparent 70%)}
+.orb::after{content:'';position:absolute;inset:0;border-radius:50%;pointer-events:none;z-index:3;background:radial-gradient(ellipse 38% 22% at 30% 16%,rgba(255,255,255,.55),transparent 70%)}
 .wave{position:absolute;left:-50%;width:200%;height:200%;border-radius:41%;animation:spin 10s linear infinite;will-change:transform;transition:top 1s ease}
 .w1{background:var(--wa)}.w2{background:var(--wb);animation-duration:15s;animation-direction:reverse}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -47,12 +47,13 @@ button{font:inherit;color:var(--ink);cursor:pointer}
 .tip{display:flex;gap:14px;align-items:center;cursor:pointer;font-size:14px;line-height:1.75}.tip i{font-style:normal;font-size:26px}
 .tl{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;scrollbar-width:none}.tl::-webkit-scrollbar{display:none}
 .chip{flex:none;padding:9px 14px;border-radius:16px;font-size:13px;color:var(--mute);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14)}
-.chip.done{color:#9bffdc;background:rgba(52,211,153,.16);border-color:rgba(52,211,153,.4)}.chip.done::after{content:" ✓"}
+.chip.done{color:#9bffdc;background:rgba(52,211,153,.16);border-color:rgba(52,211,153,.4)}.chip.done::after{content:' ✓'}
 .chip.now{color:#04141d;font-weight:800;background:linear-gradient(135deg,var(--a1),var(--a2));border-color:#fff}
 .wk{display:flex;gap:8px;height:130px}.col{flex:1;min-width:0;display:grid;gap:6px;justify-items:center;grid-template-rows:1fr auto}
 .bar{width:100%;border-radius:14px;position:relative;overflow:hidden;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}
 .bar i{position:absolute;left:0;right:0;bottom:0;border-radius:12px;background:linear-gradient(180deg,var(--a1),var(--a2));transition:height .8s}
 .bar.ok i{background:linear-gradient(180deg,#b6ffe6,#1fb98a)}.col.td .bar{border-color:rgba(255,255,255,.7)}.col span{font-size:12px;color:var(--mute)}
+.wk.m{gap:3px}.wk.m .col{gap:4px}.wk.m .bar{border-radius:6px}.wk.m .bar i{border-radius:5px}.wk.m .col span{font-size:9px;white-space:nowrap}
 .th{display:flex;gap:14px;justify-content:center;margin-bottom:16px}
 .th button{width:44px;height:44px;border-radius:50%;border:2px solid rgba(255,255,255,.3)}.th button.on{border-color:#fff;transform:scale(1.15)}
 .hl{display:grid;gap:8px;margin-bottom:12px}
@@ -81,89 +82,101 @@ li{display:flex;justify-content:space-between;padding:11px 14px;border-radius:16
 </style>
 </head>
 <body>
-<div id="splash"><svg viewBox="0 0 64 80"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--a1)"/><stop offset="1" style="stop-color:var(--a2)"/></linearGradient></defs><path d="M32 4C32 4 6 34 6 52a26 26 0 0052 0C58 34 32 4 32 4z" fill="url(#sg)"/><path d="M18 50a14 14 0 006 11" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none" opacity=".7"/></svg><b>مَيّة</b></div>
-<div class="bg"></div>
+<div id='splash'><svg viewBox='0 0 64 80'><defs><linearGradient id='sg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' style='stop-color:var(--a1)'/><stop offset='1' style='stop-color:var(--a2)'/></linearGradient></defs><path d='M32 4C32 4 6 34 6 52a26 26 0 0052 0C58 34 32 4 32 4z' fill='url(#sg)'/><path d='M18 50a14 14 0 006 11' stroke='#fff' stroke-width='4' stroke-linecap='round' fill='none' opacity='.7'/></svg><b>مَيّة</b></div>
+<div class='bg'></div>
 <main>
-  <header class="glass"><div><h1 id="hi">مَيّة 💧</h1><div class="sub" id="date"></div></div><div class="badge" id="streak">🔥 ٠</div></header>
+  <header class='glass'><div><h1 id='hi'>مَيّة 💧</h1><div class='sub' id='date'></div></div><div class='badge' id='streak'>🔥 ٠</div></header>
 
-  <div class="pg on" id="pg0">
-    <section class="glass warn" id="warn"><i>⚠️</i><span>فيه صلاحيات ناقصة ممكن تمنع الرنّة. اضغط هنا لتفعيلها خطوة بخطوة.</span></section>
-    <section class="glass hero">
-      <div class="stage" id="stage">
-        <svg viewBox="0 0 260 260"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--a1)"/><stop offset="1" style="stop-color:var(--a2)"/></linearGradient></defs>
-          <circle cx="130" cy="130" r="118" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="10"/>
-          <circle id="ring" cx="130" cy="130" r="118" fill="none" stroke="url(#g)" stroke-width="10" stroke-linecap="round" stroke-dasharray="741.4" stroke-dashoffset="741.4" transform="rotate(-90 130 130)"/></svg>
-        <div class="orb"><div class="wave w1" id="w1"></div><div class="wave w2" id="w2"></div>
-          <div class="txt"><b id="cur">0</b><span>من <span id="goalTxt"></span> مل</span></div></div>
+  <div class='pg on' id='pg0'>
+    <section class='glass warn' id='warn'><i>⚠️</i><span>فيه صلاحيات ناقصة ممكن تمنع الرنّة. اضغط هنا لتفعيلها خطوة بخطوة.</span></section>
+    <section class='glass hero'>
+      <div class='stage' id='stage'>
+        <svg viewBox='0 0 260 260'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' style='stop-color:var(--a1)'/><stop offset='1' style='stop-color:var(--a2)'/></linearGradient></defs>
+          <circle cx='130' cy='130' r='118' fill='none' stroke='rgba(255,255,255,.14)' stroke-width='10'/>
+          <circle id='ring' cx='130' cy='130' r='118' fill='none' stroke='url(#g)' stroke-width='10' stroke-linecap='round' stroke-dasharray='741.4' stroke-dashoffset='741.4' transform='rotate(-90 130 130)'/></svg>
+        <div class='orb'><div class='wave w1' id='w1'></div><div class='wave w2' id='w2'></div>
+          <div class='txt'><b id='cur'>0</b><span>من <span id='goalTxt'></span> مل</span></div></div>
       </div>
-      <div class="ms" id="ms"><div data-p="25">٢٥٪</div><div data-p="50">٥٠٪</div><div data-p="75">٧٥٪</div><div data-p="100">🏆</div></div>
-      <div class="row">
-        <div class="stat"><b id="left">0</b><span>متبقي (مل)</span></div>
-        <div class="stat"><b id="per">0</b><span>كل تذكير (مل)</span></div>
-        <div class="stat"><b id="pct">0٪</b><span>الإنجاز</span></div>
+      <div class='ms' id='ms'><div data-p='25'>٢٥٪</div><div data-p='50'>٥٠٪</div><div data-p='75'>٧٥٪</div><div data-p='100'>🏆</div></div>
+      <div class='row'>
+        <div class='stat'><b id='left'>0</b><span>متبقي (مل)</span></div>
+        <div class='stat'><b id='per'>0</b><span>كل تذكير (مل)</span></div>
+        <div class='stat'><b id='pct'>٠٪</b><span>الإنجاز</span></div>
       </div>
     </section>
-    <section class="glass"><h2>سجّل اللي شربته</h2>
-      <div class="btns">
-        <button class="add" data-ml="100"><em>💧</em>100<small>رشفة</small></button>
-        <button class="add" data-ml="200"><em>🥃</em>200<small>مل</small></button>
-        <button class="add" data-ml="250"><em>🥛</em>250<small>كوباية</small></button>
-        <button class="add" data-ml="500"><em>🧴</em>500<small>زجاجة</small></button>
+    <section class='glass'><h2>سجّل اللي شربته</h2>
+      <div class='btns'>
+        <button class='add' data-ml='100'><em>💧</em>100<small>رشفة</small></button>
+        <button class='add' data-ml='200'><em>🥃</em>200<small>مل</small></button>
+        <button class='add' data-ml='250'><em>🥛</em>250<small>كوباية</small></button>
+        <button class='add' data-ml='500'><em>🧴</em>500<small>زجاجة</small></button>
       </div></section>
-    <section class="glass tip" id="tip"><i>✨</i><span id="tipT"></span></section>
-    <section class="glass"><h2>مواعيد النهارده ⏰</h2><div class="tl" id="tl"></div></section>
+    <section class='glass tip' id='tip'><i>✨</i><span id='tipT'></span></section>
+    <section class='glass'><h2>مواعيد النهارده ⏰</h2><div class='tl' id='tl'></div></section>
   </div>
 
-  <div class="pg" id="pg1">
-    <section class="glass"><h2>ملخص</h2>
-      <div class="row">
-        <div class="stat"><b id="st2">0</b><span>أيام متتالية</span></div>
-        <div class="stat"><b id="avg">0</b><span>متوسط ٧ أيام</span></div>
-        <div class="stat"><b id="best">0</b><span>أفضل يوم</span></div>
+  <div class='pg' id='pg1'>
+    <section class='glass'><h2>ملخص</h2>
+      <div class='row'>
+        <div class='stat'><b id='st2'>0</b><span>أيام متتالية</span></div>
+        <div class='stat'><b id='avg'>0</b><span>متوسط ٧ أيام</span></div>
+        <div class='stat'><b id='best'>0</b><span>أفضل يوم</span></div>
       </div></section>
-    <section class="glass"><h2>آخر 7 أيام</h2><div class="wk" id="wk"></div></section>
-    <section class="glass"><h2>سجل النهارده</h2><ul id="log"></ul>
-      <div class="row" style="margin-top:10px"><button class="pill" id="undo">تراجع عن آخر مرة</button></div></section>
+    <section class='glass'><h2>آخر ٣٠ يوم</h2>
+      <div class='row'>
+        <div class='stat'><b id='avg30'>0</b><span>متوسط يومي (مل)</span></div>
+        <div class='stat'><b id='tot30'>0</b><span>لتر اتشرب</span></div>
+        <div class='stat'><b id='hit30'>0</b><span>أيام حققت الهدف</span></div>
+      </div>
+      <div class='row' style='margin-top:10px'>
+        <div class='stat'><b id='lng'>0</b><span>أطول ستريك (يوم)</span></div>
+        <div class='stat'><b id='bwd'>—</b><span>أفضل يوم في الأسبوع</span></div>
+      </div></section>
+    <section class='glass'><h2>الأيام الأخيرة</h2>
+      <div class='row' style='margin-bottom:12px'><button class='pill main' id='r7'>٧ أيام</button><button class='pill' id='r30'>٣٠ يوم</button></div>
+      <div class='wk' id='wk'></div></section>
+    <section class='glass'><h2>سجل النهارده</h2><ul id='log'></ul>
+      <div class='row' style='margin-top:10px'><button class='pill' id='undo'>تراجع عن آخر مرة</button></div></section>
   </div>
 
-  <div class="pg" id="pg2">
-    <section class="glass"><h2>فحص التذكيرات 🔔</h2>
-      <div class="hl" id="hl"></div>
-      <div class="row wrap"><button class="pill main" id="fix">تفعيل الناقص</button><button class="pill" id="test">جرّب الرنّة بعد ٥ ثواني</button></div>
-      <div class="row wrap" style="margin-top:10px"><button class="pill main" id="snd">🎵 اختيار صوت الإشعار</button><button class="pill" id="aps">إعدادات التطبيق</button></div>
-      <div class="sub" style="margin-top:10px">لو موبايلك شاومي أو أوبو أو فيفو أو سامسونج، افتح إعدادات التطبيق وفعّل «التشغيل التلقائي» وخلّي البطارية «بدون قيود».</div>
+  <div class='pg' id='pg2'>
+    <section class='glass'><h2>فحص التذكيرات 🔔</h2>
+      <div class='hl' id='hl'></div>
+      <div class='row wrap'><button class='pill main' id='fix'>تفعيل الناقص</button><button class='pill' id='test'>جرّب الرنّة بعد ٥ ثواني</button></div>
+      <div class='row wrap' style='margin-top:10px'><button class='pill main' id='snd'>🎵 اختيار صوت الإشعار</button><button class='pill' id='aps'>إعدادات التطبيق</button></div>
+      <div class='sub' style='margin-top:10px'>لو موبايلك شاومي أو أوبو أو فيفو أو سامسونج، افتح إعدادات التطبيق وفعّل «التشغيل التلقائي» وخلّي البطارية «بدون قيود».</div>
     </section>
-    <section class="glass"><h2>المظهر</h2>
-      <div class="th" id="th">
-        <button data-t="ocean" style="background:linear-gradient(135deg,#22d3ee,#6366f1)"></button>
-        <button data-t="sunset" style="background:linear-gradient(135deg,#fb7185,#f59e0b)"></button>
-        <button data-t="aurora" style="background:linear-gradient(135deg,#a78bfa,#4ade80)"></button>
-        <button data-t="mint" style="background:linear-gradient(135deg,#34d399,#a3e635)"></button>
+    <section class='glass'><h2>المظهر</h2>
+      <div class='th' id='th'>
+        <button data-t='ocean' style='background:linear-gradient(135deg,#22d3ee,#6366f1)'></button>
+        <button data-t='sunset' style='background:linear-gradient(135deg,#fb7185,#f59e0b)'></button>
+        <button data-t='aurora' style='background:linear-gradient(135deg,#a78bfa,#4ade80)'></button>
+        <button data-t='mint' style='background:linear-gradient(135deg,#34d399,#a3e635)'></button>
       </div>
       <h2>هدفك اليومي</h2>
-      <div class="f">
-        <div><label>وزنك (كجم)</label><input id="kg" type="number" inputmode="numeric" placeholder="مثلاً 75"></div>
-        <div><label>الهدف (مل)</label><input id="goal" type="number" inputmode="numeric"></div>
+      <div class='f'>
+        <div><label>وزنك (كجم)</label><input id='kg' type='number' inputmode='numeric' placeholder='مثلاً 75'></div>
+        <div><label>الهدف (مل)</label><input id='goal' type='number' inputmode='numeric'></div>
       </div>
-      <div class="row"><button class="pill" id="calc">احسب من وزني</button><button class="pill main" id="save">حفظ الهدف</button></div>
-      <div class="sub" style="margin-top:10px">الحساب التقريبي 40 مل لكل كجم. التزم بالكمية اللي الدكتور حددها لك.</div>
+      <div class='row'><button class='pill' id='calc'>احسب من وزني</button><button class='pill main' id='save'>حفظ الهدف</button></div>
+      <div class='sub' style='margin-top:10px'>الحساب التقريبي 40 مل لكل كجم. التزم بالكمية اللي الدكتور حددها لك.</div>
     </section>
   </div>
 </main>
 
-<div class="dock">
-  <nav class="nav"><div class="ind" id="ind"></div>
-    <button class="on" data-i="0"><i>🏠</i>الرئيسية</button>
-    <button data-i="1"><i>📊</i>إحصائيات</button>
-    <button data-i="2"><i>⚙️</i>إعدادات</button>
+<div class='dock'>
+  <nav class='nav'><div class='ind' id='ind'></div>
+    <button class='on' data-i='0'><i>🏠</i>الرئيسية</button>
+    <button data-i='1'><i>📊</i>إحصائيات</button>
+    <button data-i='2'><i>⚙️</i>إعدادات</button>
   </nav>
-  <button class="fab" id="fab">＋</button>
+  <button class='fab' id='fab'>＋</button>
 </div>
-<div id="scrim"></div>
-<div id="sheet" class="glass"><h2>كمية مخصصة</h2>
-  <div class="row"><button class="pill" id="m50">−٥٠</button><input id="cust" type="number" inputmode="numeric" value="300"><button class="pill" id="p50">+٥٠</button></div>
-  <div class="row" style="margin-top:12px"><button class="pill" id="cx">إلغاء</button><button class="pill main" id="cadd">إضافة</button></div></div>
-<div id="toast"></div>
+<div id='scrim'></div>
+<div id='sheet' class='glass'><h2>كمية مخصصة</h2>
+  <div class='row'><button class='pill' id='m50'>−٥٠</button><input id='cust' type='number' inputmode='numeric' value='300'><button class='pill' id='p50'>+٥٠</button></div>
+  <div class='row' style='margin-top:12px'><button class='pill' id='cx'>إلغاء</button><button class='pill main' id='cadd'>إضافة</button></div></div>
+<div id='toast'></div>
 
 <script>
 const $=id=>document.getElementById(id);
@@ -176,19 +189,24 @@ const ar=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
 const sum=l=>l.reduce((a,x)=>a+x.ml,0);
 let S;try{S=JSON.parse(localStorage.getItem('water'))}catch(e){}
 if(!S)S={goal:3000,kg:'',day:today(),log:[]};
-S.hist=S.hist||{};
-const save=()=>{S.hist[S.day]=sum(S.log);try{localStorage.setItem('water',JSON.stringify(S))}catch(e){}};
+S.hist=S.hist||{};S.goals=S.goals||{};S.r=S.r||7;
+const gOf=k=>S.goals[k]||S.goal;
+const save=()=>{S.hist[S.day]=sum(S.log);S.goals[S.day]=S.goal;try{localStorage.setItem('water',JSON.stringify(S))}catch(e){}};
 function roll(){if(S.day!==today()){S.hist[S.day]=sum(S.log);S.day=today();S.log=[];save()}}
 roll();
 const SLOTS=[];for(let m=480;m<=1320;m+=30)SLOTS.push(m);
 const per=()=>Math.max(50,Math.round(S.goal/SLOTS.length/10)*10);
 const fmt=m=>{const h=Math.floor(m/60),mm=m%60,p=h>=12?'م':'ص',h12=h%12||12;return ar(h12)+':'+ar(String(mm).padStart(2,'0'))+' '+p};
 const TIPS=['اشرب على رشفات صغيرة ومتفرقة بدل كمية كبيرة مرة واحدة.','ابدأ يومك بكوباية مية أول ما تصحى.','خلّي زجاجة مية جنبك طول اليوم عشان متنساش.','لون البول الفاتح علامة كويسة على الترطيب.','لو حسيت بأي أعراض غريبة، كلّم دكتورك.'];
+const WD=['الأحد','الإتنين','التلات','الأربع','الخميس','الجمعة','السبت'];
 let ti=new Date().getDate()%TIPS.length,HS=null;
 function toast(t){const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),3000)}
-function streak(){let n=0,d=new Date();if((S.hist[dk(d)]||0)<S.goal)d.setDate(d.getDate()-1);while((S.hist[dk(d)]||0)>=S.goal){n++;d.setDate(d.getDate()-1)}return n}
+function streak(){let n=0,d=new Date();const k0=dk(d);if((S.hist[k0]||0)<gOf(k0))d.setDate(d.getDate()-1);while(true){const k=dk(d);if(!S.hist[k]||S.hist[k]<gOf(k))break;n++;d.setDate(d.getDate()-1)}return n}
+function longest(){const ks=Object.keys(S.hist).filter(k=>S.hist[k]>=gOf(k)).sort();let best=0,run=0,prev=null;ks.forEach(k=>{const t=Date.parse(k+'T12:00:00');run=(prev!==null&&Math.round((t-prev)/864e5)===1)?run+1:1;prev=t;if(run>best)best=run});return best}
+function bestWd(){const s=[0,0,0,0,0,0,0],c=[0,0,0,0,0,0,0];Object.keys(S.hist).forEach(k=>{const w=new Date(k+'T12:00:00').getDay();s[w]+=S.hist[k];c[w]++});let bi=-1,bv=0;for(let i=0;i<7;i++){if(c[i]&&s[i]/c[i]>bv){bv=s[i]/c[i];bi=i}}return bi<0?'—':WD[bi]}
+function fillSet(){$('goal').value=S.goal;$('kg').value=S.kg}
 function theme(){document.documentElement.dataset.t=S.t||'ocean';document.querySelectorAll('#th button').forEach(b=>b.classList.toggle('on',b.dataset.t===(S.t||'ocean')))}
-function show(i){document.querySelectorAll('.pg').forEach((p,k)=>p.classList.toggle('on',k===i));document.querySelectorAll('.nav button').forEach((b,k)=>b.classList.toggle('on',k===i));$('ind').style.transform=`translateX(${-i*100}%)`;window.scrollTo(0,0)}
+function show(i){document.querySelectorAll('.pg').forEach((p,k)=>p.classList.toggle('on',k===i));document.querySelectorAll('.nav button').forEach((b,k)=>b.classList.toggle('on',k===i));$('ind').style.transform=`translateX(${-i*100}%)`;if(i===2)fillSet();window.scrollTo(0,0)}
 document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>show(+b.dataset.i));
 
 function render(){
@@ -201,17 +219,24 @@ function render(){
   const top=100-pct*0.9;$('w1').style.top=top+'%';$('w2').style.top=(top+2)+'%';
   $('ring').style.strokeDashoffset=741.4*(1-pct/100);
   document.querySelectorAll('#ms div').forEach(d=>d.classList.toggle('on',pct>=+d.dataset.p));
-  $('goal').value=S.goal;$('kg').value=S.kg;$('streak').textContent='🔥 '+ar(streak());$('st2').textContent=ar(streak());
+  const sk=streak();$('streak').textContent='🔥 '+ar(sk);$('st2').textContent=ar(sk);
   $('date').textContent=new Date().toLocaleDateString('ar-EG',{weekday:'long',day:'numeric',month:'long'});
   $('tipT').textContent=TIPS[ti];
   const nm=new Date().getHours()*60+new Date().getMinutes(),nx=SLOTS.find(s=>s>nm);
-  $('tl').innerHTML=SLOTS.map(s=>`<div class="chip ${s<=nm?'done':s===nx?'now':''}" ${s===nx?'id="nowc"':''}>${fmt(s)}</div>`).join('');
+  $('tl').innerHTML=SLOTS.map(s=>`<div class='chip ${s<=nm?'done':s===nx?'now':''}' ${s===nx?'id=nowc':''}>${fmt(s)}</div>`).join('');
   const nc=$('nowc');if(nc&&!render.sc){render.sc=1;setTimeout(()=>{try{nc.scrollIntoView({inline:'center',block:'nearest'});window.scrollTo(0,0)}catch(e){}},50)}
-  const wk=[],vals=[];for(let i=6;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);const v=S.hist[dk(d)]||0;vals.push(v);const p=Math.min(100,v/S.goal*100);
-    wk.push(`<div class="col ${i===0?'td':''}"><div class="bar ${v>=S.goal?'ok':''}"><i style="height:${p}%"></i></div><span>${'حنثرخجس'[d.getDay()]}</span></div>`)}
-  $('wk').innerHTML=wk.join('');
-  $('avg').textContent=ar(Math.round(vals.reduce((a,b)=>a+b,0)/7));$('best').textContent=ar(Math.max(0,...Object.values(S.hist)));
-  $('log').innerHTML=S.log.length?S.log.slice().reverse().map(x=>`<li><span>💧 ${ar(x.ml)} مل</span><span>${x.t}</span></li>`).join(''):'<div class="empty">لسه مشربتش النهارده. ابدأ بكوباية.</div>';
+  const R=S.r===30?30:7,wk=[];
+  for(let i=R-1;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);const k=dk(d),v=S.hist[k]||0,p=Math.min(100,v/gOf(k)*100);
+    const lab=R===7?'حنثرخجس'[d.getDay()]:(i%5===0?ar(d.getDate()):'&nbsp;');
+    wk.push(`<div class='col ${i===0?'td':''}'><div class='bar ${v>=gOf(k)?'ok':''}'><i style='height:${p}%'></i></div><span>${lab}</span></div>`)}
+  $('wk').innerHTML=wk.join('');$('wk').classList.toggle('m',R===30);
+  $('r7').classList.toggle('main',R===7);$('r30').classList.toggle('main',R===30);
+  let t7=0;for(let i=6;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);t7+=S.hist[dk(d)]||0}
+  $('avg').textContent=ar(Math.round(t7/7));$('best').textContent=ar(Math.max(0,...Object.values(S.hist)));
+  let t30=0,hit=0,n=0;for(let i=29;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);const k=dk(d);if(S.hist[k]!==undefined){n++;t30+=S.hist[k];if(S.hist[k]>=gOf(k))hit++}}
+  $('avg30').textContent=ar(Math.round(t30/Math.max(1,n)));$('tot30').textContent=ar((t30/1000).toFixed(1)).replace('.','٫');
+  $('hit30').textContent=ar(hit);$('lng').textContent=ar(longest());$('bwd').textContent=bestWd();
+  $('log').innerHTML=S.log.length?S.log.slice().reverse().map(x=>`<li><span>💧 ${ar(x.ml)} مل</span><span>${x.t}</span></li>`).join(''):'<div class=empty>لسه مشربتش النهارده. ابدأ بكوباية.</div>';
 }
 function boom(){const st=$('stage'),c=['#7df5ff','#b6ffe6','#fff','#ffd86b','#a5b4fc'];for(let i=0;i<14;i++){const e=document.createElement('span');e.className='c';const a=Math.random()*6.28,d=80+Math.random()*80;e.style.cssText=`background:${c[i%5]};--x:${Math.cos(a)*d}px;--y:${Math.sin(a)*d}px;--r:${Math.random()*540}deg`;st.appendChild(e);setTimeout(()=>e.remove(),1300)}}
 function add(ml){
@@ -231,10 +256,12 @@ $('cadd').onclick=()=>{const v=+$('cust').value;if(v<10||v>2000){toast('اكتب
 document.querySelectorAll('#th button').forEach(b=>b.onclick=()=>{S.t=b.dataset.t;save();theme()});
 $('tip').onclick=()=>{ti=(ti+1)%TIPS.length;$('tipT').textContent=TIPS[ti]};
 $('undo').onclick=()=>{S.log.pop();save();render()};
+$('r7').onclick=()=>{S.r=7;save();render()};
+$('r30').onclick=()=>{S.r=30;save();render()};
 $('calc').onclick=()=>{const k=+$('kg').value;if(!k){toast('اكتب وزنك الأول');return}$('goal').value=Math.round(k*40/50)*50};
 $('save').onclick=async()=>{
   const g=+$('goal').value;if(g<500){toast('الهدف قليل أوي');return}
-  S.goal=g;S.kg=$('kg').value;save();render();
+  S.goal=g;S.kg=$('kg').value;save();render();fillSet();
   if(await schedule(false))toast('تم حفظ الهدف وتجديد التذكيرات ✅');
   health();
 };
@@ -263,11 +290,11 @@ async function health(){
   HS=st;paintH();return st;
 }
 function paintH(){
-  if(!HS){$('warn').classList.remove('on');$('hl').innerHTML='<div class="empty">الفحص بيشتغل جوه التطبيق على الموبايل بس.</div>';return}
+  if(!HS){$('warn').classList.remove('on');$('hl').innerHTML='<div class=empty>الفحص بيشتغل جوه التطبيق على الموبايل بس.</div>';return}
   const h=HS,ok=h.n>=SLOTS.length;
   $('warn').classList.toggle('on',!(h.notif&&h.exact&&h.battery&&ok));
   const rows=[['الإشعارات',h.notif],['التنبيهات الدقيقة (Alarms)',h.exact],['استثناء من توفير البطارية',h.battery],['التذكيرات المجدولة ('+ar(h.n)+' من '+ar(SLOTS.length)+')',ok]];
-  $('hl').innerHTML=rows.map(r=>`<div class="hr"><div class="dot ${r[1]?'ok':''}"></div><span>${r[0]}</span></div>`).join('');
+  $('hl').innerHTML=rows.map(r=>`<div class='hr'><div class='dot ${r[1]?'ok':''}'></div><span>${r[0]}</span></div>`).join('');
 }
 async function fixNext(){
   if(!LN){toast('الفحص بيشتغل جوه التطبيق على الموبايل بس');return}
@@ -299,7 +326,7 @@ async function heal(){
 }
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){render();heal()}});
 
-theme();save();render();setInterval(render,60000);
+theme();save();fillSet();render();setInterval(render,60000);
 setTimeout(()=>$('splash').classList.add('off'),900);
 setTimeout(async()=>{await heal();if(LN&&!localStorage.getItem('perm3')){localStorage.setItem('perm3','1');const h=HS;if(h&&!(h.notif&&h.exact&&h.battery))fixNext()}},1300);
 </script>
